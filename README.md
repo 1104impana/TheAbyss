@@ -1,2 +1,2 @@
 # TheAbyss
-Fun interactive drawing application
+Fun interactive drawing application built with react
